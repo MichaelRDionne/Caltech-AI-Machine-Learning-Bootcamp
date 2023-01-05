@@ -174,6 +174,21 @@ class Run:
             print("Enter your choice: ")
 
             choice = int(input())
+
+            if choice == 1:
+                print("Enter the customer ID: ")
+                customerID = input()
+                if customerID == self.customerID:
+                    print("Enter the AccountID: ")
+                    AccountID = input()
+                    if AccountID == self.AccountID:
+                        account.GetAccountInfo()
+                    else:
+                        print("Invalid AccountID")
+                else:
+                    print("Invalid customer ID")
+                    exit()
+            choice = int(input())
             if choice == 1:
                 print("Enter the customer ID: ")
                 customerID = input()
